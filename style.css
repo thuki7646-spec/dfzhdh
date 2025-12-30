@@ -1,0 +1,15 @@
+#suggestions {
+    background: #f1f1f1;
+    max-height: 120px;
+    overflow-y: auto;
+    border-radius: 5px;
+}
+
+.suggestion {
+    padding: 5px;
+    cursor: pointer;
+}
+
+.suggestion:hover {
+    background: #ddd;
+}
